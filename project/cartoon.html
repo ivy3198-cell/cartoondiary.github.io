@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Diary</title>
+    <link rel="stylesheet" href="cartoon.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">Cartoon Diary</a>
+        </div>
+        <div class="navlinks">
+            <a href="about.html">About</a>
+            <a href="cartoon.html">Cartoons</a>
+            <a href="reviews.html">Reviews</a>
+        </div>
+        <div class="signup">
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </nav>
+    <div class="content">
+        <div class="mostpopular">
+            <h4>#1 Most Popular</h4>
+            <h1>Turning Red</h1>
+            <h3>About</h3>
+            <p>A thirteen-year-old girl is torn between staying her mother's dutiful daughter and the changes of adolescence. And as if the challenges were not enough, whenever she gets overly excited she transforms into a giant red panda.</p>
+            <div class="details">
+                <p>
+                    <b>Release date:</b> March 1, 2022 <br>
+                    <b>Director:</b> Domee Shi <br>
+                    <b>Rating:</b> PG <br>
+                    <b>Genre:</b> Animation, Comedy, Drama <br>
+                    <b>Running Time:</b> 100 minutes <br>
+                </p>
+            </div>
+            <button onclick="alert('Please sign in or create an account to watch.'); window.location.href='signin2.html'">Watch Now</button> <!-- used ONE line of js for the alert, if it's not okay, 
+                                                                                                                                                it can be removed since it doesn't affect anything-->
+        </div>
+        <img src="./cartoons/turningred.png" width="15%" height="auto" class="img"> <hr>
+        <h1 class="trendtxt"><u>Trending</u></h1>
+        <div class="trending">
+            <div class="slider" style="
+                --width: 100px;
+                --height: 50px;
+                --quantity: 10;
+            ">
+                <div class="list">
+                    <div class="item" style="--position: 1"><a href="./cartoonsvidnosignin/cartoon1.html"><img src="./cartoons/cartoon1.jpg">Mr Bean</a></div>
+                    <div class="item" style="--position: 2"><a href="./cartoonsvidnosignin/cartoon2.html"><img src="./cartoons/cartoon2.png">The House of Magic</a></div>
+                    <div class="item" style="--position: 3"><a href="./cartoonsvidnosignin/cartoon3.html"><img src="./cartoons/cartoon3.png">Red Shoes and The Seven Dwarfs</a></div>
+                    <div class="item" style="--position: 4"><a href="./cartoonsvidnosignin/cartoon4.html"><img src="./cartoons/cartoon4.png">Luck</a></div>
+                    <div class="item" style="--position: 5"><a href="./cartoonsvidnosignin/cartoon5.html"><img src="./cartoons/cartoon5.png">Wish</a></div>
+                    <div class="item" style="--position: 6"><a href="./cartoonsvidnosignin/cartoon6.html"><img src="./cartoons/cartoon6.png">Luca</a></div>
+                    <div class="item" style="--position: 7"><a href="./cartoonsvidnosignin/cartoon7.html"><img src="./cartoons/cartoon7.png">Encanto</a></div>
+                    <div class="item" style="--position: 8"><a href="./cartoonsvidnosignin/cartoon8.html"><img src="./cartoons/cartoon8.png">Little Charmers</a></div>
+                    <div class="item" style="--position: 9"><a href="./cartoonsvidnosignin/cartoon9.html"><img src="./cartoons/cartoon9.png">Bubble Guppies</a></div>
+                    <div class="item" style="--position: 10"><a href="./cartoonsvidnosignin/cartoon10.html"><img src="./cartoons/cartoon10.png">Ciao Alberto</a></div>
+                </div>
+            </div>
+        </div>
+        <a href="#">
+            <img src="./pics/arrow.jpg" class="arrow">
+        </a>
+    </div>

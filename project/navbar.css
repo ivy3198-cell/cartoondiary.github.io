@@ -1,0 +1,97 @@
+html { 
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: 'Roboto Condensed';
+    src: url('RobotoCondensed-VariableFont_wght.ttf');
+}   
+
+body {
+    font-family: 'Roboto Condensed';
+    background-color: black;
+    color: white;
+}
+
+.navbar {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: 2px 28px;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo a:hover {
+    color: #c0c0c0;
+}
+
+.navlinks a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+.navlinks a:hover {
+    text-decoration: underline;
+    color: #c0c0c0;
+}
+
+.signup a {
+    border: 2px solid #ffffff;
+    padding: 5px 45px; 
+    border-radius: 5px;
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+.signup a:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    transition: ease 0.3s;
+}
+
+.arrow {
+    position: fixed;
+    right: 2%;
+    top: 90%;
+    width: 50px;
+    animation-name: appear;
+    animation-timeline: scroll(y);
+}
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        display: none;
+ 	position: fixed;
+    }
+
+    3% {
+        opacity: 0;
+	display: none;
+    }
+
+    3.5% {
+        opacity: 1;
+	display: block;
+    }
+
+    100% {
+        opacity: 1;
+        display: block;
+	position: fixed;
+    }
+}

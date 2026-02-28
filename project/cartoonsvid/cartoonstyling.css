@@ -1,0 +1,138 @@
+.content {
+    margin-top: 100px;
+}
+
+.content h1 {
+    display: block;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+.content h3 {
+    display: block;
+    margin-left: 150px;
+    margin-top: 40px;
+    font-size: 24px;
+}
+
+.content p {
+    margin-left: 150px;
+    text-align: justify;
+    text-justify: inter-word;
+    width: 400px;
+    font-size: 22px;
+}
+
+.details p {
+    font-size: 12px;
+    margin-bottom: 50px;
+}
+
+.content button {
+    display: block;
+    margin-left: 148px;
+    margin-top: -20px;
+    font-size: 18px;
+    padding: 7px 18px;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.content button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transition: ease 0.3s;
+}
+
+.img {
+    display: block;
+    float: right;
+    margin-top: -420px;
+    margin-right: 150px;
+}
+
+.trendtxt {
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+}
+
+.slider {
+    width: 100%;
+    height: var(--height);
+    margin-bottom: 250px;
+}
+
+.slider .list {
+    display: flex;
+    width: 100%;
+    min-width: calc(var(--width) * var(--quantity));
+    position: relative;
+}
+
+.slider .list .item {
+    width: var(--width);
+    height: var(--height);
+    position: absolute;
+    left: 100%;
+    animation: sliding 7s linear infinite;
+    animation-delay: calc( (7s / var( --quantity) ) * var(--position) );
+}
+
+@keyframes sliding {
+    from {
+        left: 100%;
+    }
+    to {
+        left: calc(var(--width) * -1);
+    }
+}
+
+.slider .list .item img {
+    width: 100%;
+}
+
+.slider .list .item a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    font-family: 'Roboto Condensed';
+} 
+
+.arrow {
+    position: fixed;
+    right: 2%;
+    top: 90%;
+    width: 50px;
+    animation-name: appear;
+    animation-timeline: scroll(y);
+}
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        display: none;
+    }
+    3% {
+        opacity: 0;
+	display: none;
+    }
+
+    3.5% {
+        opacity: 1;
+	display: block;
+    }
+    100% {
+        opacity: 1;
+        display: block;
+    }
+}

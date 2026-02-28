@@ -1,0 +1,76 @@
+.addareview {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.addareview form {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0 auto;
+}
+
+.addareview label {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.addareview input {
+    box-sizing: border-box;
+    padding: 5px;
+    width: 400px !important;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 20px;
+}
+
+.addareview textarea {
+    padding: 5px;
+    width: 390px !important;
+    height: 150px !important;
+    border-radius: 5px;
+    border: none;
+    width: 300px;
+    height: 150px;
+    margin-bottom: 20px;
+}
+
+.stars input {
+    display: none;
+}
+
+.stars input+label {
+    font-size: 40px;
+    padding: 5px;
+    cursor: pointer;
+    text-shadow: 2px 2px 4px #424242;
+    transition: 0.1s ease;
+}
+
+.stars input:checked+label ~ label {
+    color: #424242;
+}
+
+.submit {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    font-size: 18px;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff !important;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transition: ease 0.3s;
+}

@@ -1,0 +1,146 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.content h1 {
+    margin-top: 90px;
+    margin-left: 9%;
+    font-size: 48px;
+    font-weight: bold;
+    transform: translateX(-100vw);
+    animation: slidetocenter 1.5s ease-out forwards;
+}
+
+@keyframes slidetocenter {
+  to {    transform: translateX(0);
+  }
+}
+
+.main {
+    margin-top: -100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.main p {
+    margin-top: 100px;
+    text-align: justify;
+    text-justify: inter-word;
+    width: 400px;
+    font-size: 24px;
+    transform: translateX(-100vw);
+    animation: slidetocenter 1.5s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.main img {
+    width: 400px;
+    height: auto;
+    transform: translateX(100vw);
+    animation: slidetocenter 1.5s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    margin-left: 7.7%;
+    margin-top: 20px;
+}
+
+.but1 {
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    padding: 5px 35px; 
+    border-radius: 5px;
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    transform: translateX(-100vw);
+    animation: slidetocenter 1.5s ease-out forwards;
+    animation-delay: 1s;
+}
+
+.but1:hover {
+    background-color: #f1f1f1;
+    color: #000000;
+    transition: ease 0.3s;
+    cursor: pointer;
+}
+
+.but2 {
+    background-color: #1f1f1f;
+    border: 2px solid #ffffff;
+    padding: 5px 35px; 
+    border-radius: 5px;
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    transform: translateX(100vw);
+    animation: slidetocenter 1s ease-out forwards;
+    animation-delay: 1.5s;
+}
+
+.but2:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transition: ease 0.3s;
+    cursor: pointer;
+}
+
+.infos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 100px;
+    max-width: 1000px; 
+    margin: 40px auto;
+    padding: 10px;
+    transform: translateY(100vh);
+    animation: slideup 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 1s;
+} 
+
+@keyframes slideup {
+  to {
+    transform: translateY(0);
+  }
+}
+
+.info { 
+    background-color: #ffffff00;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid #ffffff;
+    text-align: left;
+}
+
+.info2 { 
+    background-color: #ffffff00;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid #ffffff;
+    text-align: left;
+    margin-top: -50px;
+}
+
+
+.info h2, .info2 h2 {
+    font-size: 30px;
+}
+
+.info p, .info2 p {
+    font-size: 20px;
+}
+
+.arrow {
+    position: fixed;
+    right: 2%;
+    top: 90%;
+    width: 50px;
+}

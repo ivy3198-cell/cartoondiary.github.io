@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Diary | Add a Review</title>
+    <link rel="stylesheet" href="navbar2.css">
+    <link rel="stylesheet" href="addareview.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="./signedin/index2.html">Cartoon Diary</a>
+        </div>
+        <div class="navlinks">
+            <a href="./signedin/about2.html">About</a>
+            <a href="./signedin/cartoon2.html">Cartoons</a>
+            <a href="./signedin/reviews2.html">Reviews</a>
+        </div>
+        <div class="signup">
+            <a href="index.html">Sign Out</a>
+        </div>
+    </nav>
+    <div class="addareview">
+        <h1>Add a Review</h1>
+        <form action="reviews.html" method="get" target="_self" onsubmit="alert('Review submitted!')">
+            <label for="username" class="usertext">Username</label> <br> <br>
+            <input type="text" id="username" class="username" name="username" required><br><br>
+            <label for="cartoon" class="subject">Subject</label> <br> <br>
+            <input type="text" id="sub" class="sub" name="sub" required><br><br>
+            <label for="review" class="review">Review</label> <br> <br> 
+            <textarea id="review" name="review" required></textarea><br><br>
+            <label for="rating">Rating</label> <br> <br>
+            <div class="stars">
+                <input type="radio" name="star1" id="star1">
+                <label for="star1" class="fa fa-star"></label>
+                <input type="radio" name="star1" id="star2">
+                <label for="star2" class="fa fa-star"></label>
+                <input type="radio" name="star1" id="star3">
+                <label for="star3" class="fa fa-star"></label>
+                <input type="radio" name="star1" id="star4">
+                <label for="star4" class="fa fa-star"></label>
+                <input type="radio" name="star1" id="star5">
+                <label for="star5" class="fa fa-star"></label>
+            </div>
+            <input type="submit" value="Submit Review" class="submit">
+        </form>
+    </div>
+</body>
+</html>

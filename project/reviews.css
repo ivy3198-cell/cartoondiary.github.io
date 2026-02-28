@@ -1,0 +1,98 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  margin-top: 50px;
+}
+
+.content hr {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid white;
+} 
+
+.ratings {
+    text-align: center;
+}
+
+.topreviews {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 100px;
+    max-width: 1000px; 
+    margin: 40px auto;
+    padding: 10px;
+} 
+
+.review { 
+    background-color: #ffffff00;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid #ffffff;
+    text-align: left;
+}
+
+.addareview {
+    position: fixed;
+    bottom: 20px;
+    left: 35px;
+    z-index: 1000;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.imgtooltip {
+    position: relative;
+    display: inline-flex; 
+}
+
+.imgtooltip img {
+    display: block;
+    width: 60px;
+    height: auto;
+}
+
+/* tooltip styling */
+.imgtooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 110%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    opacity: 0;
+    transition: 0.2s ease;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* the little arrow below the tooltip */
+.imgtooltip::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: #333;
+    opacity: 0;
+    transition: 0.2s ease;
+    z-index: 10;
+}
+
+.imgtooltip:hover::after {
+    opacity: 1;
+    bottom: 125%;
+}
+
+.imgtooltip:hover::before {
+    opacity: 1;
+    bottom: 115%;
+}

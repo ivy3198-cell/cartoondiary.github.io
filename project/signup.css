@@ -1,0 +1,64 @@
+.signuppg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.signuppg h1 {
+    margin-top: 80px;
+    color: #ffffff;
+}
+
+.signuppg label {
+    color:#ffffff;
+    font-size: 22px;
+}
+
+.signuppg input {
+    width: 400px;
+    height: 35px;
+}
+
+.submit {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    font-size: 18px;
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: #ffffff;
+    color: #ffffff;
+    transition: ease 0.3s;
+}
+
+.signin {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.signin h4, .signin a {
+    font-weight: lighter;
+}
+
+.signin h4 {
+    color: #ffffff;
+}
+
+.signin a {
+    text-decoration: none;
+    color: #d6d6d6;
+}
+
+.signin a:hover {
+    text-decoration: underline;
+    color: #9e9e9e;
+}

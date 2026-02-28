@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="navbar.css">
+    <title>Cartoons | Sign Up</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">Cartoon Diary</a>
+        </div>
+        <div class="navlinks">
+            <a href="about.html">About</a>
+            <a href="cartoon.html">Cartoons</a>
+            <a href="reviews.html">Reviews</a>
+        </div>
+        <div class="signup">
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </nav>
+    <div class="signuppg">
+        <h1>Sign Up</h1>
+        <form action="./signedin/index2.html" method="get">
+            <label for="username" class="usertext">Username</label> <br> <br>
+            <input type="text" id="username" class="username" name="username" required><br><br>
+            <label for="email">Email</label> <br> <br> 
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="password">Password</label> <br><br>
+            <input type="password" id="password" name="password" required><br><br>
+            <label for="confirmpassword">Confirm Password</label> <br><br>
+            <input type="password" id="confirmpassword" name="confirmpassword" required><br><br>
+            <input type="checkbox" id="terms" name="terms" required style="width: 15px; height: 15px;"> <!-- inline css cuz it's faster-->
+            <label for="terms" style="font-size: 18px; color: #ffffff;" required>I agree to the <u>Terms and Conditions</u></label><br><br>
+            <input type="submit" value="Get Started" class="submit" target="_self">
+        </form>
+    </div>
+    <div class="signin">
+        <h4>Already have an account? <a href="signin.html">Sign In</a></h4> <!-- outside the form because the signup button format keeps affecting this but im too lazy to edit -->
+    </div>
+</body>
+</html>
